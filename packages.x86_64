@@ -11,7 +11,6 @@ amd-ucode
 arch-install-scripts
 b43-fwcutter
 base
-bolt
 btrfs-progs
 clonezilla
 #cloud-init
@@ -20,7 +19,6 @@ darkhttpd
 ddrescue
 dhcpcd
 diffutils
-dmidecode
 dmraid
 dnsmasq
 dosfstools
@@ -31,21 +29,16 @@ ethtool
 exfatprogs
 f2fs-tools
 fatresize
-foot-terminfo
 fsarchiver
-ghostty-terminfo
 gpart
 gpm
 gptfdisk
 grml-zsh-config
 hdparm
-hyperv
 intel-ucode
 irssi
 iwd
 jfsutils
-kmscon-terminfo
-ldns
 lftp
 linux
 linux-firmware
@@ -57,7 +50,6 @@ man-pages
 mc
 mdadm
 memtest86+
-memtest86+-efi
 mkinitcpio
 mkinitcpio-archiso
 mkinitcpio-nfs-utils
@@ -72,10 +64,7 @@ nilfs-utils
 nmap
 ntfsprogs
 nvme-cli
-open-iscsi
-open-vm-tools
 openconnect
-openpgp-card-tools
 openssh
 openvpn
 partclone
@@ -83,12 +72,10 @@ parted
 partimage
 ppp
 pptpclient
-refind
 reflector
 #reiserfsprogs
 rsync
 sdparm
-sequoia-sq
 sg3_utils
 smartmontools
 sof-firmware
@@ -98,7 +85,6 @@ syslinux
 systemd-resolvconf
 tcpdump
 testdisk
-tpm2-tools
 udftools
 usb_modeswitch
 usbmuxd
