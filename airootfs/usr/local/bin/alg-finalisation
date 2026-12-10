@@ -34,7 +34,8 @@ cp -r /etc/skel/.config /root/
 # Remove Calamares from dash
 gsettings set org.gnome.shell favorite-apps "$(gsettings get org.gnome.shell favorite-apps | sed "s/, 'calamares.desktop'//")"
 
-# Sync pacman databases
-pacman -Syy --noconfirm
+# No 'pacman -Syy' here: the installed packages match the sync databases
+# copied from the ISO, and refreshing them without upgrading would leave a
+# partial upgrade. Updates go through a full 'pacman -Syu'.
 
 rm -f /usr/local/bin/{alg-finalisation,livecd-sound,Installation_guide}
