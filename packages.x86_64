@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 vim
 qemu-guest-agent
+spice-vdagent
 pv
 linux-firmware-marvell
 bind
