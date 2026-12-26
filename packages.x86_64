@@ -12,6 +12,7 @@ amd-ucode
 arch-install-scripts
 b43-fwcutter
 base
+gcc-libs
 broadcom-wl-dkms
 btrfs-progs
 clonezilla
